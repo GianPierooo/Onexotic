@@ -1,0 +1,160 @@
+/**
+ * Estilos Globales de OnExotic
+ * 
+ * Este archivo contiene:
+ * - Importaciones de Tailwind CSS
+ * - Variables CSS personalizadas
+ * - Estilos base para HTML y body
+ * - Utilidades personalizadas
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   VARIABLES CSS PERSONALIZADAS
+   ============================================ */
+
+:root {
+  /* Colores de fondo */
+  --bg-primary: #050505;
+  --bg-secondary: #0a0a0a;
+  --bg-card: #111111;
+  --bg-hover: #1a1a1a;
+  
+  /* Colores de texto */
+  --text-primary: #FFFFFF;
+  --text-secondary: #E5E5E5;
+  --text-muted: #999999;
+  
+  /* Acentos */
+  --accent-neon-green: #00FF88;
+  --accent-neon-green-dark: #00CC6A;
+  --accent-metallic: #C0C0C0;
+  --accent-metallic-dark: #808080;
+  
+  /* Estados */
+  --status-success: #00FF88;
+  --status-error: #FF4444;
+  --status-warning: #FFAA00;
+  --status-info: #00AAFF;
+  
+  /* Bordes */
+  --border-primary: #333333;
+  --border-secondary: #1a1a1a;
+  --border-accent: #00FF88;
+  --border-metallic: #C0C0C0;
+}
+
+/* ============================================
+   ESTILOS BASE
+   ============================================ */
+
+@layer base {
+  /* Reset básico y estilos para HTML */
+  html {
+    @apply scroll-smooth;
+    font-size: 16px; /* Base para rem */
+  }
+  
+  /* Estilos para body - Fondo oscuro, texto claro */
+  body {
+    @apply bg-[#050505] text-white;
+    font-family: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+  }
+  
+  /* Títulos - Fuente gótica/moderna */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', 'Oswald', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Enlaces - Estilo con acento verde */
+  a {
+    @apply text-[#00FF88] transition-colors duration-300;
+  }
+  
+  a:hover {
+    @apply text-[#00CC6A];
+  }
+  
+  /* Scrollbar personalizado (opcional) */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-[#0a0a0a];
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#333333] rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#00FF88];
+  }
+}
+
+/* ============================================
+   COMPONENTES PERSONALIZADOS
+   ============================================ */
+
+@layer components {
+  /* Clase para contenedor principal - Usa todo el ancho disponible */
+  .container-onxotic {
+    @apply w-full mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 2xl:px-20;
+  }
+  
+  /* Clase para secciones con espaciado generoso */
+  .section-onxotic {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  /* Clase para títulos de sección */
+  .section-title {
+    @apply font-['Bebas_Neue','Oswald'] text-4xl md:text-5xl lg:text-6xl;
+    @apply text-white mb-8 md:mb-12;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* ============================================
+   UTILIDADES PERSONALIZADAS
+   ============================================ */
+
+@layer utilities {
+  /* Texto con efecto neón verde */
+  .text-neon-green {
+    @apply text-[#00FF88];
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+  }
+  
+  /* Borde con efecto neón */
+  .border-neon {
+    @apply border-2 border-[#00FF88];
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+  }
+  
+  /* Fondo con gradiente sutil */
+  .bg-gradient-dark {
+    background: linear-gradient(180deg, #050505 0%, #0a0a0a 100%);
+  }
+  
+  /* Efecto hover para cards */
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+  
+  .card-hover:hover {
+    @apply transform -translate-y-1;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  }
+}
+
