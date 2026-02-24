@@ -157,10 +157,10 @@ const Footer: React.FC = () => {
                 ))}
               </div>
 
-              {/* Logo pequeño - logo03_200x100.png */}
+              {/* Logo pequeño - Logo OnExotic */}
               <div className="relative w-28 h-7 mb-4">
                 {/*<Image
-                  src="/imagenes/logo03_200x100.png"
+                  src="/imagenes/Logo-Onexotic_negroconblanco3.png"
                   alt="OnExotic"
                   fill
                   className="object-contain object-left"

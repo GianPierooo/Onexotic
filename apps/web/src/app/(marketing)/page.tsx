@@ -19,6 +19,7 @@ import Link from 'next/link';
 import Layout from '@/components/layout/Layout';
 import Button from '@/components/ui/Button';
 import SectionTitle from '@/components/ui/SectionTitle';
+import HeroCarousel from '@/components/ui/HeroCarousel';
 import ProductGrid from '@/components/shop/ProductGrid';
 import Card from '@/components/ui/Card';
 import SkullIcon from '@/components/ui/SkullIcon';
@@ -30,10 +31,27 @@ export default function HomePage() {
   const bestSellers = getBestSellers(4);
   return (
     <Layout currentPath="/">
-      {/* Hero Section */}
+      {/* Hero Section con carrusel de imágenes */}
       <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
-        {/* Fondo con gradiente oscuro */}
-        <div className="absolute inset-0 bg-gradient-to-b from-bg-primary via-bg-secondary to-bg-primary" />
+        {/* Carrusel de fondo: imágenes en rotación (orden aleatorio) */}
+        <HeroCarousel
+          images={[
+            '/imagenes/ropa/polo_sin_mangas/polo_ojosdearnold.png',
+            '/imagenes/ropa/polo_sin_mangas/suelo_arnold_polo.png',
+            '/imagenes/ropa/polo_sin_mangas/aatras_suelo_arnold_polo.png',
+            '/imagenes/ropa/polo_sin_mangas/atras_sin_mangas.png',
+            '/imagenes/Logo-Onexotic_negroconblanco3.png',
+            '/imagenes/Logo-Onexotic_blanco2.png',
+          ]}
+          interval={4500}
+          randomize
+          imageOpacity={0.45}
+        />
+        {/* Overlay oscuro para legibilidad del texto */}
+        <div
+          className="absolute inset-0 z-[1] bg-gradient-to-b from-black/80 via-black/70 to-black/85"
+          aria-hidden
+        />
         
         {/* Contenido del Hero */}
         <div className="relative z-10 container-onxotic text-center">

@@ -106,11 +106,7 @@ export default function ProductoDetailPage() {
     setIsAddingToCart(false);
     
     if (success) {
-      alert(`Se agregaron ${quantity} unidad(es) al carrito`);
-      // Opcional: resetear cantidad
       setQuantity(1);
-    } else {
-      alert('Error al agregar al carrito. Por favor intenta de nuevo.');
     }
   };
 

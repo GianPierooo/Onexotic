@@ -53,15 +53,15 @@ const Header: React.FC<HeaderProps> = ({
             className="flex items-center space-x-3 group"
             aria-label="OnExotic Home"
           >
-            {/* Logo principal - logo03_200x100.png (formato horizontal, ideal para header) */}
-            <div className="relative w-40 md:w-48 h-10 md:h-12">
+            {/* Logo principal - Logo OnExotic (negro/blanco) */}
+            <div className="relative w-28 md:w-36 h-7 md:h-9">
               <Image
-                src="/imagenes/logo03_200x100.png"
+                src="/imagenes/Logo-Onexotic_negroconblanco3.png"
                 alt="OnExotic - Streetwear Oscuro Premium"
                 fill
                 className="object-contain object-left transition-opacity duration-300 group-hover:opacity-80"
                 priority
-                sizes="(max-width: 768px) 160px, 192px"
+                sizes="(max-width: 768px) 112px, 144px"
               />
             </div>
           </Link>

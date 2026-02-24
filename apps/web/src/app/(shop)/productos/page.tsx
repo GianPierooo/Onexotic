@@ -15,7 +15,7 @@ import { Product } from '@/components/shop/ProductCard';
 import { getAllProducts, filterProductsByCategory, searchProducts, getProductById } from '@/data/mockProducts';
 import { useCartContext } from '@/context/CartContext';
 
-const categories = ['Todas', 'Hoodies', 'T-Shirts', 'Jeans', 'Sneakers', 'Jackets', 'Pants', 'Accessories', 'Sweaters'];
+const categories = ['Todas', 'Polos', 'Hoodies', 'T-Shirts', 'Jeans', 'Sneakers', 'Jackets', 'Pants', 'Accessories', 'Sweaters'];
 
 export default function ProductosPage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -160,11 +160,7 @@ export default function ProductosPage() {
                   1
                 );
                 
-                if (success) {
-                  alert('Producto agregado al carrito');
-                } else {
-                  alert('Error al agregar al carrito');
-                }
+                // Sin mensaje al agregar; el contador del carrito indica el cambio
               }}
             />
           ) : (
